@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="334" viewBox="0 0 1100 334">
     <style>text{font-family:Arial,sans-serif;fill:#eaecef}@media(prefers-reduced-motion:reduce){.snake{display:none}}</style>
     <rect width="1100" height="334" fill="#0d1016"/>
-    <text x="46" y="52" font-size="26" font-weight="bold">47 contributions over the past year</text>
-    <text x="1054" y="52" text-anchor="end" font-size="23">19 public repositories</text>
+    <text x="46" y="52" font-size="26" font-weight="bold">50 contributions over the past year</text>
+    <text x="1054" y="52" text-anchor="end" font-size="23">7 public repositories</text>
 <rect x="47" y="83" width="15" height="15" rx="3" fill="#242932"/>
 <rect x="47" y="102" width="15" height="15" rx="3" fill="#242932"/>
 <rect x="47" y="121" width="15" height="15" rx="3" fill="#242932"/>
@@ -368,8 +368,9 @@
 <rect x="1016" y="178" width="15" height="15" rx="3" fill="#242932"/>
 <rect x="1016" y="197" width="15" height="15" rx="3" fill="#242932"/>
 <rect x="1035" y="83" width="15" height="15" rx="3" fill="#242932"/>
-<rect x="1035" y="102" width="15" height="15" rx="3" fill="#242932"/>
+<rect x="1035" y="102" width="15" height="15" rx="3" fill="#722039"/>
+<rect x="1035" y="121" width="15" height="15" rx="3" fill="#b52141"/>
 <path class="snake" d="M54 90 H1042 v19 H54 v19 H1042 v19 H54 v19 H1042 v19 H54 v19 H1042" fill="none" stroke="#ff3956" stroke-linecap="round" stroke-width="11" stroke-dasharray="76 7200">
       <animate attributeName="stroke-dashoffset" from="76" to="-7200" dur="29s" repeatCount="indefinite"/></path>
     <text x="46" y="261" font-size="20" letter-spacing="2" style="fill:#a8b2c1">REPOSITORIES BY PRIMARY LANGUAGE</text>
-    <text x="46" y="303" font-size="26">Python 7   ·   CSS 3   ·   HTML 2   ·   TypeScript 2</text></svg>
+    <text x="46" y="303" font-size="26">TypeScript 2   ·   CSS 1   ·   JavaScript 1   ·   Python 1</text></svg>
