@@ -4,9 +4,9 @@
 
 ## 01 / About me
 
-I’m Baiastan. I build Python APIs, real-time web apps and dashboards. I also direct AI coding agents: my latest result is a 3D driving game that runs in a browser tab.
+I’m Baiastan. I build Python APIs, real-time web apps and dashboards. I also direct AI coding agents: my latest results are a 3D driving game and a residential quarter you can walk into, both in a browser tab.
 
-I like following a problem from the data source to the interface. For example, I used the same electronics catalog to build a searchable storefront and to investigate which product categories had the most discounts.
+I like following a problem from the data source to the interface. For example, I used the same electronics catalog to build a searchable storefront and to [investigate which product categories had the most discounts](https://github.com/parenok54/sulpak-price-analysis).
 
 ## 02 / Technology stack
 
@@ -51,17 +51,26 @@ Walk around an Audi RS 7 Mansory, open its doors and look inside the engine. The
 </tr>
 </table>
 
-### Sulpak Analytics　·　Price analysis
+### Aldenur Yard　·　3D website for a residential quarter
 
-[![Streamlit dashboard for the Sulpak electronics catalog](assets/dashboard.png)](https://sulpak-price-analysis.streamlit.app)
+<a href="https://parenok54.github.io/aldenur-yard/"><img src="assets/aldenur-hero.jpg" width="100%" alt="Three apartment houses around a courtyard at sunset, with lit windows and shops on the ground floor"></a>
 
-I analyzed **1,937 listings across seven categories**. In this snapshot, around half of in-stock washing machines were discounted, compared with just 2% of laptops. The dashboard lets you explore prices, stock and discounts by category.
+A website concept for a property developer. Raise the houses from bare frame to finished facade, switch day to night, and step into a furnished flat. The floor plans and the 3D rooms come from the same data, so every flat fits the building.
 
-**[Live dashboard ↗](https://sulpak-price-analysis.streamlit.app)**　·　[Source and methodology](https://github.com/parenok54/sulpak-price-analysis)
+**[Open the site ↗](https://parenok54.github.io/aldenur-yard/)**　·　[Source and how it works](https://github.com/parenok54/aldenur-yard#readme)
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/aldenur-flat.jpg" width="100%" alt="A furnished two-bedroom flat seen from above beside its floor plan"><br><sub><b>The flats.</b> Four layouts slide out of the floor they belong to.</sub></td>
+<td width="50%" valign="top"><img src="assets/aldenur-parking.jpg" width="100%" alt="The quarter lifted above its underground car park"><br><sub><b>The car park.</b> The quarter rises to show the level under the yard.</sub></td>
+</tr>
+</table>
+
+<sub>Aldenur is a fictional company. The houses and flats do not exist and nothing is for sale.</sub>
 
 ## 04 / How I work with AI agents
 
-An AI agent wrote the code for Night drive. I decided what it should become and kept sending it back until it felt right.
+An AI agent wrote the code for Night drive and Aldenur Yard. I decided what each should become and kept sending them back until they felt right.
 
 1. **Brief.** I describe the result, the mood and a reference, and hand over the real material, such as the car model.
 2. **Choose.** For bigger decisions I ask for options first. That is how the studio and the game ended up in one tab, joined by a single camera move.
